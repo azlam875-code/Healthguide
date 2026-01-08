@@ -1,25 +1,36 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-    <title>HealthGuide AI</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Health Guide</title>
     <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&display=swap" rel="stylesheet">
 </head>
 <body>
-<div class="container">
-    <h1>HealthGuide AI</h1>
-    <p class="subtitle">Smarter symptom guidance, diet & home care suggestions</p>
+    <header>
+        <h1>Health Guide</h1>
+        <p>Symptoms → Suggestions → Support</p>
+    </header>
 
-    <input id="symptomInput" placeholder="Enter symptom (ex: fever, cold, cough)">
-    <button onclick="processSymptom()">Check</button>
+    <main>
+        <div class="input-container">
+            <label for="symptoms">Describe your symptoms</label>
+            <input type="text" id="symptoms" placeholder="e.g., fever, cough, headache">
+            <button id="check-btn">Check</button>
+        </div>
 
-    <div id="resultBox"></div>
+        <div id="results-container">
+            <!-- Results will be dynamically inserted here -->
+        </div>
+    </main>
 
-    <div class="google-box">
-        <p>Still unsure?</p>
-        <button onclick="googleIt()">Search on Google</button>
-    </div>
-</div>
+    <footer>
+        <p>Not medical diagnosis. For guidance only.</p>
+    </footer>
 
-<script src="app.js"></script>
+    <script src="app.js"></script>
 </body>
 </html>
