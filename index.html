@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>HealthGuide AI</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="container">
+    <h1>HealthGuide AI</h1>
+    <p class="subtitle">Smarter symptom guidance, diet & home care suggestions</p>
+
+    <input id="symptomInput" placeholder="Enter symptom (ex: fever, cold, cough)">
+    <button onclick="processSymptom()">Check</button>
+
+    <div id="resultBox"></div>
+
+    <div class="google-box">
+        <p>Still unsure?</p>
+        <button onclick="googleIt()">Search on Google</button>
+    </div>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
